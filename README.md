@@ -25,7 +25,7 @@ Minecraft 1.20.1 client/server utility for hiding the in-game HUD from server co
 
 ## HUD compatibility
 
-The Forge build hides regular HUD overlays individually instead of cancelling the complete HUD render pass. Title text, title subtitles, actionbar messages and vanilla subtitles remain visible.
+The Forge build hides regular HUD overlays individually instead of cancelling the complete HUD render pass. Title text, actionbar messages and vanilla subtitles remain visible.
 
 Forge also has optional compatibility with Subtitle Mod 1.3.3: its custom subtitles stay visible while the HUD is hidden. Subtitle Mod and CatoAPI are not required dependencies.
 

@@ -18,7 +18,7 @@ public class HideHudForgeClient {
     @SubscribeEvent
     public void onOverlayPre(RenderGuiOverlayEvent.Pre event) {
         if (isPersistentTextOverlay(event)) {
-            // Titles, subtitles and actionbar messages are intentionally kept visible.
+            // Titles, actionbar messages and subtitles must remain visible.
             RenderSystem.setShaderColor(1f, 1f, 1f, 1f);
             return;
         }
@@ -49,6 +49,7 @@ public class HideHudForgeClient {
     private boolean isPersistentTextOverlay(RenderGuiOverlayEvent event) {
         var overlayId = event.getOverlay().id();
         return VanillaGuiOverlay.TITLE_TEXT.id().equals(overlayId)
+            || VanillaGuiOverlay.RECORD_OVERLAY.id().equals(overlayId)
             || VanillaGuiOverlay.SUBTITLES.id().equals(overlayId);
     }
 }
