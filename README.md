@@ -1,6 +1,6 @@
 # Hide HUD Mod
 
-Minecraft 1.20.1 client/server utility for hiding the complete in-game HUD from server commands.
+Minecraft 1.20.1 client/server utility for hiding the in-game HUD from server commands.
 
 ## Commands
 
@@ -25,7 +25,11 @@ Minecraft 1.20.1 client/server utility for hiding the complete in-game HUD from 
 
 ## HUD compatibility
 
-The mod suppresses the vanilla HUD and loader/API HUD overlay paths rather than only hiding individual vanilla widgets. This is intended to also suppress HUD overlays such as minimaps when they render through the standard HUD/overlay pipeline, including Xaero's minimap on supported 1.20.1 installations.
+The Forge build hides regular HUD overlays individually instead of cancelling the complete HUD render pass. Title text, title subtitles, actionbar messages and vanilla subtitles remain visible.
+
+Forge also has optional compatibility with Subtitle Mod 1.3.3: its custom subtitles stay visible while the HUD is hidden. Subtitle Mod and CatoAPI are not required dependencies.
+
+The mod also suppresses supported HUD overlays such as minimaps, including Xaero's minimap on supported 1.20.1 installations.
 
 No client command is required: the server command sends the HUD state to each targeted client.
 
